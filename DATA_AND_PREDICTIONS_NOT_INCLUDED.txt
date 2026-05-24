@@ -1,0 +1,15 @@
+DATA AND PREDICTIONS ARE NOT INCLUDED
+
+This code-only archive does not include:
+- clinical datasets or patient-level files;
+- CTU-UHB records;
+- Australian cohort files or extracted Australian feature tables;
+- synthetic datasets;
+- example or demo prediction streams;
+- precomputed REALM outputs;
+- trained model weights;
+- calibrators or thresholds.
+
+To run the CTU-UHB extraction scripts, obtain the public CTU-UHB WFDB records from the official source and place the .hea/.dat files in an approved local folder.
+
+To run the metrics, alert, intervention-impact, feature-importance, or base-learner scripts, supply approved input tables that match the schemas in schemas/.

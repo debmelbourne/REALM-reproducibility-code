@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated REALM manuscript and this archived code release."
+title: "REALM reproducibility code"
+type: software
+authors:
+  - name: "REALM authors"
+version: "1.0.0"
+date-released: "2026-05-24"
+license: "BSD-3-Clause"
+abstract: "Research reproducibility code accompanying the REALM manuscript, including representative preprocessing utilities, outcome mapping helpers, recording-duration and signal-quality summaries, evaluation utilities, leakage checks, feature-importance reporting, and a reference base-learner implementation. This archive contains research code and schemas only and excludes clinical datasets, trained production models, calibrated thresholds, deployment infrastructure, proprietary optimization pipelines, and identifiable CTU-UHB records."
+
+keywords:
+  - cardiotocography
+  - fetal heart rate
+  - machine learning
+  - clinical prediction
+  - reproducibility

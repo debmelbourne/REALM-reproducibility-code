@@ -1,0 +1,15 @@
+{
+  "description": "Required structure for alert and lead-time aggregation from precomputed 30-second risk streams. This is schema only, not data.",
+  "required_columns": {
+    "patient_id": "unique patient or record identifier",
+    "time_sec": "time of the risk estimate in seconds from the start of the analysed window/trace",
+    "risk_score": "risk score or predicted probability supplied by the user/reviewer",
+    "birth_time_sec": "birth/delivery time in the same time base as time_sec"
+  },
+  "optional_columns": {
+    "cohort": "cohort label",
+    "y_true": "binary outcome label",
+    "clinician_intervention": "1=clinician-triggered intervention, 0=no intervention",
+    "operative_mode": "mode of delivery/intervention category"
+  }
+}

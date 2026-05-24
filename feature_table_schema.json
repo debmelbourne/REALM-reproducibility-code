@@ -1,0 +1,12 @@
+{
+  "description": "Required structure for feature-importance and base-learner reference scripts. This is schema only, not data.",
+  "required_columns": {
+    "patient_id": "unique patient or record identifier; used for grouped splitting where available",
+    "y_true": "binary outcome label, 1=asphyxia/positive, 0=negative",
+    "feature_*": "one or more numeric feature columns supplied by the user/reviewer"
+  },
+  "optional_columns": {
+    "split": "train/test/validation labels if already assigned",
+    "cohort": "cohort label if applicable"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "description": "Required structure for metrics and leakage-check scripts. This is schema only, not data.",
+  "required_columns": {
+    "patient_id": "unique patient or record identifier",
+    "y_true": "binary outcome label, 1=asphyxia/positive, 0=negative",
+    "y_score": "risk score or predicted probability supplied by the user/reviewer"
+  },
+  "optional_columns": {
+    "split": "train/test/validation labels for split-overlap checks",
+    "cohort": "cohort label if applicable"
+  }
+}

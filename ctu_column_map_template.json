@@ -1,0 +1,26 @@
+{
+  "description": "Template column-map for CTU-UHB or extracted European dataset files. This is schema only, not data.",
+  "record_id_column": "record_name",
+  "fhr_signal_column": "fhr_signal",
+  "sample_rate_hz_column": "sample_rate_hz",
+  "outcome_mapping_columns": {
+    "apgar5": [
+      "apgar5",
+      "apgar_5min",
+      "apgar_score_5min"
+    ],
+    "arterial_ph": [
+      "ph",
+      "arterial_ph",
+      "cord_ph"
+    ],
+    "base_excess": [
+      "base_excess",
+      "be"
+    ],
+    "base_deficit": [
+      "base_deficit",
+      "bd"
+    ]
+  }
+}

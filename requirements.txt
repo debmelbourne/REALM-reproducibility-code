@@ -1,0 +1,32 @@
+# REALM reproducibility code package
+# Target Python: 3.10.4
+# Scope: CTU-UHB/public extraction helpers, signal-quality summaries,
+# outcome mapping, alert aggregation, intervention-impact modelling,
+# feature-importance reporting, base-learner reference code, and safety checks.
+#
+# No Australian data, synthetic data, prediction files, trained weights, calibrators,
+# thresholds, or Australian cohort files are included in this package.
+
+numpy>=1.23,<2.0
+pandas>=1.5,<3.0
+scipy>=1.10
+scikit-learn>=1.2
+matplotlib>=3.7
+openpyxl>=3.1
+joblib>=1.2
+tqdm>=4.65
+psutil>=5.9
+wfdb>=4.1
+pyarrow>=12.0
+shap>=0.42
+
+# Optional packages used in the full research environment but not required
+# for this code-only public release package:
+# tensorflow
+# torch
+# optuna
+# catboost
+# xgboost
+# pytorch-tabnet
+# antropy
+# ruptures

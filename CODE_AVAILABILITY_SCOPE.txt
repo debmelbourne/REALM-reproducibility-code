@@ -1,0 +1,32 @@
+REALM public release code: scope
+
+This archive contains public code and schema files supporting the REALM manuscript. It is code-only.
+
+Included components
+-------------------
+1. CTU-UHB WFDB header metadata extraction.
+2. CTU-UHB fetal heart-rate signal extraction.
+3. Outcome mapping from Apgar, pH, base-excess, and base-deficit fields.
+4. Recording-duration summaries from fetal heart-rate vectors.
+5. Dropout and signal-quality summaries.
+6. Alert aggregation and lead-time rules from user-supplied risk scores.
+7. Counterfactual intervention-impact summaries from patient-level alert tables.
+8. Metrics and operating-point utilities for user-supplied predictions.
+9. Overfitting, shuffled-label, permutation, and leakage checks.
+10. Feature-importance reporting for approved feature tables.
+11. A reference complementary base-learner script for approved feature tables.
+12. Reproducibility manifest logging.
+
+Not included
+------------
+1. Australian patient-level clinical data, CTG traces, extracted feature tables, or row-level outputs.
+2. CTU-UHB records or external dataset documentation.
+3. Vendor-specific or hospital-system extraction code.
+4. Production feature extraction, preprocessing, signal integration, model integration, calibration, threshold optimisation, deployment code, or deployment manifests.
+5. Trained model weights, calibrators, thresholds, or precomputed REALM outputs.
+6. Synthetic datasets, demo prediction streams, or generated output folders.
+7. Private paths, usernames, emails, project IDs, credentials, tokens, or identifiable or restricted clinical information.
+
+Rationale
+---------
+The archive provides transparent code for reproducibility of the releaseable parts of the workflow while excluding clinical data, third-party records, and non-public institutional or production components.
