@@ -190,3 +190,5 @@ This repository includes `CITATION.cff` for GitHub citation display and `.zenodo
 ## Clinical and data-use note
 
 This software is supplied for research and reproducibility. It is not a clinical device and must not be used for patient-care decisions. Users are responsible for obtaining any external data from official sources and for following the applicable dataset terms, ethics approvals, and institutional governance requirements.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20362078.svg)](https://doi.org/10.5281/zenodo.20362078)
